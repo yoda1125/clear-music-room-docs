@@ -1,3 +1,4 @@
+[English](./README.md) | **繁體中文**
 # 清透音樂室 · Clear Music Room
 
 > *A little space to breathe.*  
